@@ -23,6 +23,7 @@ Final-year CS at COMSATS Islamabad. **Open to full-time AI / automation and back
 
 - [WhatsApp AI Support Bot](https://github.com/MAAZMALIK6/WhatsApp-AI-Customer-Support-Lead-Response-Bot): Gemini agent with per-session memory and safe media fallback
 - [AI Receipt & Invoice Logger](https://github.com/MAAZMALIK6/ai-receipt-invoice-logger): schema-validated JSON extraction with a vision OCR fallback and error log
+- [Job-board lead scraper (n8n)](https://github.com/MAAZMALIK6/Job-scraper-with-n8n): JSearch + regex scoring, 200+ potential-client leads a day at Mavericks United
 - [AI Job Scraper](https://github.com/MAAZMALIK6/Job-scraper-with-Ai): Python and Playwright multi-portal scraper with filters and LLM relevance scoring
 - [Airplane damage classifier](https://github.com/MAAZMALIK6/Airplanedamageclassifier): VGG16 transfer learning with image captioning (IBM deep learning capstone)
 
@@ -30,7 +31,7 @@ Final-year CS at COMSATS Islamabad. **Open to full-time AI / automation and back
 
 #### Experience
 
-- **Business Development & Automation Associate**, Mavericks United (remote), Apr – Sep 2026: built the n8n lead pipeline into HubSpot, cut manual lead processing by roughly three-quarters, and qualified 200+ B2B prospects
+- **Business Development & Automation Associate**, Mavericks United (remote), Apr – Sep 2026: built the n8n lead pipeline into HubSpot, cut manual lead processing by roughly three-quarters, and built a job-board scraper that surfaced 200+ potential-client leads a day
 - **Software & Database Intern**, ZAB Solutions, Jul – Aug 2025: ASP.NET MVC (C#) and SQL Server for the SZABIST University portal
 
 #### Stack
