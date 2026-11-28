@@ -11,8 +11,8 @@ Final-year CS at COMSATS Islamabad. **Open to full-time AI / automation and back
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Orbit**](https://github.com/MAAZMALIK6/Orbit) | Chrome side-panel browser agent that plans, acts and verifies with any OpenAI-compatible model (cloud or local). Hands control back on logins, CAPTCHAs and payments. | JavaScript · Chrome MV3 · tool calling |
-| [**videdit**](https://github.com/MAAZMALIK6/videdit) | Raw footage → edited 16:9 / 9:16 / 1:1 video with speaker-aware, per-word captions from one transcription pass. Handles Urdu and Arabic right-to-left. CPU-only. | Python · ONNX · faster-whisper · ffmpeg · Remotion |
+| [**Orbit**](https://github.com/MAAZMALIK6/Orbit) | Chrome side-panel browser agent that plans, acts and verifies with any OpenAI-compatible model (cloud or local). Hands control back on logins, CAPTCHAs and payments. 86 unit tests in CI. | JavaScript · Chrome MV3 · tool calling |
+| [**videdit**](https://github.com/MAAZMALIK6/videdit) | Raw footage → edited 16:9 / 9:16 / 1:1 video with speaker-aware, per-word captions from one transcription pass. Handles Urdu and Arabic right-to-left. CPU-only, 177 tests. | Python · ONNX · faster-whisper · ffmpeg · Remotion |
 | [**Clinic Lead Engine**](https://github.com/MAAZMALIK6/clinic-lead-engine) | 7 scheduled n8n workflows: source → enrich → Gemini qualify → Gmail drafts → follow-ups → daily digest. Tested Code-node logic plus a build script. | n8n · Gemini · Gmail API · Docker |
 | [**AI Voice Receptionist**](https://github.com/MAAZMALIK6/ai-front-desk-n8n) | Answers questions by voice, logs every call, and books Calendar events only after details are confirmed aloud. Zero running cost. | n8n · Gemini 2.5 · Web Speech API |
 | [**Lead Enrichment → HubSpot**](https://github.com/MAAZMALIK6/Automated-Lead-Enrichment-Pipeline-n8n-Apollo.io-HubSpot) | Enriches form leads via Apollo.io, scores them 0–100 (Hot / Warm / Cold), upserts deduplicated HubSpot contacts, and alerts sales on Slack and WhatsApp. | n8n · HubSpot · Apollo.io |
