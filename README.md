@@ -3,7 +3,7 @@
 I build **LLM agents, n8n automation and Python backends** that replace manual work, with tests, retries and a human in the loop where it matters.
 Final-year CS at COMSATS Islamabad. **Open to full-time AI / automation and backend roles from July 2027**, on-site in Islamabad or remote (US / UK / EU overlap).
 
-[Portfolio](https://maazmalik6.github.io/) · [Resume (PDF)](https://maazmalik6.github.io/assets/Muhammad-Maaz-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/muhammad-maaz-3039a727a/) · [Email](mailto:malikmaaz733@gmail.com)
+[Portfolio](https://maazmalik6.github.io/) · [Resume (PDF)](https://maazmalik6.github.io/assets/Muhammad-Maaz-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/maaz-malik-dev/) · [Email](mailto:malikmaaz733@gmail.com)
 
 ---
 
@@ -31,7 +31,7 @@ Final-year CS at COMSATS Islamabad. **Open to full-time AI / automation and back
 #### Experience
 
 - **Business Development & Automation Associate**, Mavericks United (remote), Apr – Sep 2026: built the n8n lead pipeline into HubSpot, cut manual lead processing by roughly three-quarters, and qualified 200+ B2B prospects
-- **Software & Database Intern**, ZAB Solutions, Jun – Jul 2025: ASP.NET MVC (C#) and SQL Server for the SZABIST University portal
+- **Software & Database Intern**, ZAB Solutions, Jul – Aug 2025: ASP.NET MVC (C#) and SQL Server for the SZABIST University portal
 
 #### Stack
 
