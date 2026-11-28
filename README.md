@@ -1,7 +1,7 @@
 ### Hi, I'm Maaz 👋
 
 I build **LLM agents, n8n automation and Python backends** that replace manual work, with tests, retries and a human in the loop where it matters.
-Final-year CS at COMSATS Islamabad. **Open to full-time AI / automation and backend roles from July 2027**, on-site in Islamabad or remote (US / UK / EU overlap).
+Final-year CS at COMSATS Islamabad. **Open to full-time AI / automation and backend roles**, on-site in Islamabad or remote (US / UK / EU overlap).
 
 [Portfolio](https://maazmalik6.github.io/) · [Resume (PDF)](https://maazmalik6.github.io/assets/Muhammad-Maaz-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/maaz-malik-dev/) · [Email](mailto:malikmaaz733@gmail.com)
 
